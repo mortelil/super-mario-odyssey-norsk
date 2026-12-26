@@ -1,0 +1,12 @@
+# Bare publiseringsfilene versjoneres. Lokalt spillgrunnlag og arbeidsfiler beholdes privat.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/SPRÅKGUIDE.md
+!/docs/termliste.nb.json
+!/translations/
+/translations/*
+!/translations/nb-current.json
+!/skjermbilder/
